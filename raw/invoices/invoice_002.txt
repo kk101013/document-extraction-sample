@@ -1,0 +1,11 @@
+INVOICE
+
+Invoice No: INV-2026-002
+Date: 2026-06-03
+Client: Blue Works LLC
+Description: Monthly maintenance
+
+Subtotal: 120000 JPY
+Tax: 12000 JPY
+Total: 132000 JPY
+Due Date: 2026-07-03

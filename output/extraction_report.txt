@@ -1,0 +1,7 @@
+帳票抽出レポート
+====================================
+- 入力ファイル数 : 4 件
+- 抽出OK         : 3 件
+- 要確認         : 1 件
+- 出力CSV        : invoice_summary.csv
+- 出力Excel      : invoice_summary.xlsx

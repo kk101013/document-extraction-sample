@@ -1,0 +1,5 @@
+﻿file,invoice_no,issue_date,client,total_amount,due_date,status,missing_fields
+invoice_001.txt,INV-2026-001,2026-06-01,株式会社さくら商事,49500.0,2026-06-30,OK,
+invoice_002.txt,INV-2026-002,2026-06-03,Blue Works LLC,120000.0,2026-07-03,OK,
+invoice_003.txt,INV-2026-003,2026-06-05,有限会社みどり,88000.0,2026-07-05,OK,
+invoice_004.txt,,2026-06-08,株式会社オレンジ,,2026-07-08,要確認,"請求番号, 請求金額"
